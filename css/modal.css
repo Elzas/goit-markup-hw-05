@@ -47,7 +47,7 @@
   height: 24px;
   padding: 0;
   background-color: #e7e9fc;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(46, 47, 66, 0.4);
   border-radius: 50%;
   cursor: pointer;
   transition:
@@ -101,9 +101,8 @@
   display: block;
   width: 100%;
   font-family: inherit;
-  font-size: 14px;
   letter-spacing: 0.04em;
-  color: #2e2f42;
+  color: #434455;
   background-color: transparent;
   border: 1px solid rgba(46, 47, 66, 0.4);
   border-radius: 4px;
@@ -115,12 +114,15 @@
   height: 40px;
   padding-left: 38px;
   padding-right: 16px;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .modal-textarea {
   height: 120px;
   padding: 8px 16px;
-  line-height: 1.14;
+  font-size: 12px;
+  line-height: 1.17;
   resize: none;
 }
 
@@ -194,7 +196,7 @@
 
 .modal-policy-text {
   font-size: 12px;
-  line-height: 1.33;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
 }
